@@ -1,0 +1,1002 @@
+[
+  {
+    "dutch_word": "heb",
+    "english_translations": [
+      "have"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Het hebben is belangrijk.",
+    "english_sentence": "Having it is important.",
+    "number": 1
+  },
+  {
+    "dutch_word": "interessant",
+    "english_translations": [
+      "interesting"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie iets interessants.",
+    "english_sentence": "I see something interesting.",
+    "number": 2
+  },
+  {
+    "dutch_word": "bier",
+    "english_translations": [
+      "beer"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Dit is een bier.",
+    "english_sentence": "This is a beer.",
+    "number": 3
+  },
+  {
+    "dutch_word": "uur",
+    "english_translations": [
+      "hour"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Dit is een uur.",
+    "english_sentence": "This is an hour.",
+    "number": 4
+  },
+  {
+    "dutch_word": "nemen",
+    "english_translations": [
+      "take"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Het nemen is belangrijk.",
+    "english_sentence": "Taking it is important.",
+    "number": 5
+  },
+  {
+    "dutch_word": "hard",
+    "english_translations": [
+      "hard"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Deze steen is hard.",
+    "english_sentence": "This rock is hard.",
+    "number": 6
+  },
+  {
+    "dutch_word": "minuut",
+    "english_translations": [
+      "minute"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie een minuut.",
+    "english_sentence": "I see a minute.",
+    "number": 7
+  },
+  {
+    "dutch_word": "oranje",
+    "english_translations": [
+      "orange"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Dit is een oranje.",
+    "english_sentence": "This is an orange.",
+    "number": 8
+  },
+  {
+    "dutch_word": "rivier",
+    "english_translations": [
+      "river"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De rivier is mooi.",
+    "english_sentence": "The river is beautiful.",
+    "number": 9
+  },
+  {
+    "dutch_word": "koud",
+    "english_translations": [
+      "cold"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Het is koud vandaag.",
+    "english_sentence": "It is cold today.",
+    "number": 10
+  },
+  {
+    "dutch_word": "mensen",
+    "english_translations": [
+      "people"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie mensen.",
+    "english_sentence": "I see people.",
+    "number": 11
+  },
+  {
+    "dutch_word": "zonnig",
+    "english_translations": [
+      "sunny"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Vandaag is het zonnig.",
+    "english_sentence": "Today is sunny.",
+    "number": 12
+  },
+  {
+    "dutch_word": "deur",
+    "english_translations": [
+      "door"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De deur is mooi.",
+    "english_sentence": "The door is beautiful.",
+    "number": 13
+  },
+  {
+    "number": 14,
+    "dutch_word": "arm",
+    "english_translations": [
+      "arm"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De arm is heel mooi.",
+    "english_sentence": "The arm is very beautiful."
+  },
+  {
+    "dutch_word": "vlees",
+    "english_translations": [
+      "meat"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Ik zie vlees.",
+    "english_sentence": "I see meat.",
+    "number": 15
+  },
+  {
+    "dutch_word": "brood",
+    "english_translations": [
+      "bread"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Dit is brood.",
+    "english_sentence": "This is bread.",
+    "number": 16
+  },
+  {
+    "dutch_word": "melk",
+    "english_translations": [
+      "milk"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De melk is belangrijk.",
+    "english_sentence": "The milk is important.",
+    "number": 17
+  },
+  {
+    "dutch_word": "boom",
+    "english_translations": [
+      "tree"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie een boom.",
+    "english_sentence": "I see a tree.",
+    "number": 18
+  },
+  {
+    "dutch_word": "seconde",
+    "english_translations": [
+      "second"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Een seconde alstublieft",
+    "english_sentence": "One second please",
+    "number": 19
+  },
+  {
+    "dutch_word": "tijd",
+    "english_translations": [
+      "time"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De tijd is belangrijk.",
+    "english_sentence": "Time is important.",
+    "number": 20
+  },
+  {
+    "dutch_word": "shirt",
+    "english_translations": [
+      "shirt"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Dit is een shirt.",
+    "english_sentence": "This is a shirt.",
+    "number": 21
+  },
+  {
+    "dutch_word": "zelden",
+    "english_translations": [
+      "rarely"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik kom zelden hier.",
+    "english_sentence": "I rarely come here.",
+    "number": 22
+  },
+  {
+    "dutch_word": "voelen",
+    "english_translations": [
+      "feeling"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het voelen is belangrijk.",
+    "english_sentence": "Feeling is important.",
+    "number": 23
+  },
+  {
+    "number": 24,
+    "dutch_word": "land",
+    "english_translations": [
+      "land"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het land is heel mooi.",
+    "english_sentence": "The land is very beautiful."
+  },
+  {
+    "dutch_word": "warm",
+    "english_translations": [
+      "warm"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Het is warm vandaag.",
+    "english_sentence": "It is warm today.",
+    "number": 25
+  },
+  {
+    "dutch_word": "schoon",
+    "english_translations": [
+      "clean"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Het huis is schoon.",
+    "english_sentence": "The house is clean.",
+    "number": 26
+  },
+  {
+    "dutch_word": "wanneer",
+    "english_translations": [
+      "when"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Wanneer gaan we?",
+    "english_sentence": "When are we going?",
+    "number": 27
+  },
+  {
+    "dutch_word": "liefde",
+    "english_translations": [
+      "love"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De liefde is mooi.",
+    "english_sentence": "Love is beautiful.",
+    "number": 28
+  },
+  {
+    "dutch_word": "tomaat",
+    "english_translations": [
+      "tomato"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De tomaat is mooi.",
+    "english_sentence": "The tomato is beautiful.",
+    "number": 29
+  },
+  {
+    "dutch_word": "onderwijzen",
+    "english_translations": [
+      "teaching"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het onderwijzen is belangrijk.",
+    "english_sentence": "Teaching is important.",
+    "number": 30
+  },
+  {
+    "dutch_word": "aardappel",
+    "english_translations": [
+      "potato"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie een aardappel.",
+    "english_sentence": "I see a potato.",
+    "number": 31
+  },
+  {
+    "dutch_word": "schoen",
+    "english_translations": [
+      "shoe"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie een schoen.",
+    "english_sentence": "I see a shoe.",
+    "number": 32
+  },
+  {
+    "dutch_word": "goed",
+    "english_translations": [
+      "good"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Dit is goed.",
+    "english_sentence": "This is good.",
+    "number": 33
+  },
+  {
+    "dutch_word": "tafel",
+    "english_translations": [
+      "table"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Dit is een tafel.",
+    "english_sentence": "This is a table.",
+    "number": 34
+  },
+  {
+    "dutch_word": "weten",
+    "english_translations": [
+      "know"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het weten is belangrijk.",
+    "english_sentence": "Knowing is important.",
+    "number": 35
+  },
+  {
+    "dutch_word": "wakker",
+    "english_translations": [
+      "awake"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik ben wakker.",
+    "english_sentence": "I am awake.",
+    "number": 36
+  },
+  {
+    "dutch_word": "been",
+    "english_translations": [
+      "leg"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het been is mooi.",
+    "english_sentence": "The leg is beautiful.",
+    "number": 37
+  },
+  {
+    "dutch_word": "sok",
+    "english_translations": [
+      "sock"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Dit is een sok.",
+    "english_sentence": "This is a sock.",
+    "number": 38
+  },
+  {
+    "dutch_word": "sneeuw",
+    "english_translations": [
+      "snow"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie sneeuw.",
+    "english_sentence": "I see snow.",
+    "number": 39
+  },
+  {
+    "dutch_word": "bloem",
+    "english_translations": [
+      "flower"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie een bloem.",
+    "english_sentence": "I see a flower.",
+    "number": 40
+  },
+  {
+    "dutch_word": "vinger",
+    "english_translations": [
+      "finger"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De vinger is mooi.",
+    "english_sentence": "The finger is beautiful.",
+    "number": 41
+  },
+  {
+    "dutch_word": "mond",
+    "english_translations": [
+      "mouth"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De mond is belangrijk.",
+    "english_sentence": "The mouth is important.",
+    "number": 42
+  },
+  {
+    "dutch_word": "persoon",
+    "english_translations": [
+      "person"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Dit is een persoon.",
+    "english_sentence": "This is a person.",
+    "number": 43
+  },
+  {
+    "dutch_word": "jaar",
+    "english_translations": [
+      "year"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Ik zie een jaar.",
+    "english_sentence": "I see a year.",
+    "number": 44
+  },
+  {
+    "number": 45,
+    "dutch_word": "langzaam",
+    "english_translations": [
+      "slowly"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik loop langzaam",
+    "english_sentence": "I walk slowly"
+  },
+  {
+    "dutch_word": "luid",
+    "english_translations": [
+      "loud"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Het is luid hier.",
+    "english_sentence": "It is loud here.",
+    "number": 46
+  },
+  {
+    "dutch_word": "broek",
+    "english_translations": [
+      "pants"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Dit is een broek.",
+    "english_sentence": "These are pants.",
+    "number": 47
+  },
+  {
+    "dutch_word": "pasta",
+    "english_translations": [
+      "pasta"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Dit is pasta.",
+    "english_sentence": "This is pasta.",
+    "number": 48
+  },
+  {
+    "dutch_word": "moeilijk",
+    "english_translations": [
+      "difficult"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Dit is moeilijk.",
+    "english_sentence": "This is difficult.",
+    "number": 49
+  },
+  {
+    "dutch_word": "pet",
+    "english_translations": [
+      "cap"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De pet is mooi.",
+    "english_sentence": "The cap is beautiful.",
+    "number": 50
+  },
+  {
+    "dutch_word": "hand",
+    "english_translations": [
+      "hand"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De hand is belangrijk.",
+    "english_sentence": "The hand is important.",
+    "number": 51
+  },
+  {
+    "dutch_word": "wijn",
+    "english_translations": [
+      "wine"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De wijn is belangrijk.",
+    "english_sentence": "The wine is important.",
+    "number": 52
+  },
+  {
+    "number": 53,
+    "dutch_word": "donker",
+    "english_translations": [
+      "dark"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Het is donker hier.",
+    "english_sentence": "It is dark here."
+  },
+  {
+    "dutch_word": "stad",
+    "english_translations": [
+      "city"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De stad is belangrijk.",
+    "english_sentence": "The city is important.",
+    "number": 54
+  },
+  {
+    "dutch_word": "zus",
+    "english_translations": [
+      "sister"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De zus is mooi.",
+    "english_sentence": "The sister is beautiful.",
+    "number": 55
+  },
+  {
+    "dutch_word": "lang",
+    "english_translations": [
+      "long"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De weg is lang.",
+    "english_sentence": "The road is long.",
+    "number": 56
+  },
+  {
+    "dutch_word": "weer",
+    "english_translations": [
+      "weather"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het weer is mooi.",
+    "english_sentence": "The weather is beautiful.",
+    "number": 57
+  },
+  {
+    "number": 58,
+    "dutch_word": "wind",
+    "english_translations": [
+      "wind"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De wind is heel sterk.",
+    "english_sentence": "The wind is very strong."
+  },
+  {
+    "dutch_word": "duur",
+    "english_translations": [
+      "expensive"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Dit is duur.",
+    "english_sentence": "This is expensive.",
+    "number": 59
+  },
+  {
+    "dutch_word": "lopen",
+    "english_translations": [
+      "walking"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het lopen is gezond.",
+    "english_sentence": "Walking is healthy.",
+    "number": 60
+  },
+  {
+    "dutch_word": "vis",
+    "english_translations": [
+      "fish"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De vis is belangrijk.",
+    "english_sentence": "The fish is important.",
+    "number": 61
+  },
+  {
+    "dutch_word": "suiker",
+    "english_translations": [
+      "sugar"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie suiker.",
+    "english_sentence": "I see sugar.",
+    "number": 62
+  },
+  {
+    "dutch_word": "zout",
+    "english_translations": [
+      "salt"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Dit is zout.",
+    "english_sentence": "This is salt.",
+    "number": 63
+  },
+  {
+    "dutch_word": "boek",
+    "english_translations": [
+      "book"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het boek is mooi.",
+    "english_sentence": "The book is beautiful.",
+    "number": 64
+  },
+  {
+    "dutch_word": "jas",
+    "english_translations": [
+      "jacket"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie een jas.",
+    "english_sentence": "I see a jacket.",
+    "number": 65
+  },
+  {
+    "dutch_word": "hond",
+    "english_translations": [
+      "dog"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De hond is belangrijk.",
+    "english_sentence": "The dog is important.",
+    "number": 66
+  },
+  {
+    "dutch_word": "breed",
+    "english_translations": [
+      "wide"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie een breed bord.",
+    "english_sentence": "I see a wide board.",
+    "number": 67
+  },
+  {
+    "dutch_word": "groente",
+    "english_translations": [
+      "vegetables"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De groente is mooi.",
+    "english_sentence": "The vegetable is beautiful.",
+    "number": 68
+  },
+  {
+    "dutch_word": "goedkoop",
+    "english_translations": [
+      "cheap"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Dit is goedkoop.",
+    "english_sentence": "This is cheap.",
+    "number": 69
+  },
+  {
+    "dutch_word": "oor",
+    "english_translations": [
+      "ear"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het oor is belangrijk.",
+    "english_sentence": "The ear is important.",
+    "number": 70
+  },
+  {
+    "dutch_word": "staan",
+    "english_translations": [
+      "stand"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het staan is moeilijk.",
+    "english_sentence": "Standing is difficult.",
+    "number": 71
+  },
+  {
+    "dutch_word": "licht",
+    "english_translations": [
+      "light"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Dit is licht.",
+    "english_sentence": "This is light.",
+    "number": 72
+  },
+  {
+    "dutch_word": "storm",
+    "english_translations": [
+      "storm"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Dit is een storm.",
+    "english_sentence": "This is a storm.",
+    "number": 73
+  },
+  {
+    "dutch_word": "regen",
+    "english_translations": [
+      "rain"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie regen.",
+    "english_sentence": "I see rain.",
+    "number": 74
+  },
+  {
+    "dutch_word": "kast",
+    "english_translations": [
+      "closet"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De kast is belangrijk.",
+    "english_sentence": "The closet is important.",
+    "number": 75
+  },
+  {
+    "dutch_word": "kamer",
+    "english_translations": [
+      "room"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De kamer is mooi.",
+    "english_sentence": "The room is nice.",
+    "number": 76
+  },
+  {
+    "dutch_word": "nu",
+    "english_translations": [
+      "now"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Nu is belangrijk.",
+    "english_sentence": "Now is important.",
+    "number": 77
+  },
+  {
+    "dutch_word": "hemel",
+    "english_translations": [
+      "heaven"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De hemel is belangrijk.",
+    "english_sentence": "Heaven is important.",
+    "number": 78
+  },
+  {
+    "dutch_word": "luisteren",
+    "english_translations": [
+      "listen"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het luisteren is belangrijk.",
+    "english_sentence": "Listening is important.",
+    "number": 79
+  },
+  {
+    "dutch_word": "denken",
+    "english_translations": [
+      "thinking"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het denken is belangrijk.",
+    "english_sentence": "Thinking is important.",
+    "number": 80
+  },
+  {
+    "dutch_word": "roze",
+    "english_translations": [
+      "pink"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie iets roze.",
+    "english_sentence": "I see something pink.",
+    "number": 81
+  },
+  {
+    "dutch_word": "helder",
+    "english_translations": [
+      "clear"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Het water is helder.",
+    "english_sentence": "The water is clear.",
+    "number": 82
+  },
+  {
+    "dutch_word": "avond",
+    "english_translations": [
+      "evening"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De avond is mooi.",
+    "english_sentence": "The evening is beautiful.",
+    "number": 83
+  },
+  {
+    "dutch_word": "voet",
+    "english_translations": [
+      "foot"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Dit is een voet.",
+    "english_sentence": "This is a foot.",
+    "number": 84
+  },
+  {
+    "dutch_word": "droog",
+    "english_translations": [
+      "dry"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Het is droog vandaag.",
+    "english_sentence": "It is dry today.",
+    "number": 85
+  },
+  {
+    "dutch_word": "meer",
+    "english_translations": [
+      "lake", "more"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het meer is mooi.",
+    "english_sentence": "The lake is beautiful.",
+    "number": 86
+  },
+  {
+    "dutch_word": "spier",
+    "english_translations": [
+      "muscle"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie een spier.",
+    "english_sentence": "I see a muscle.",
+    "number": 87
+  },
+  {
+    "dutch_word": "zijn",
+    "english_translations": [
+      "to be", "are"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het zijn is belangrijk.",
+    "english_sentence": "Being is important.",
+    "number": 88
+  },
+  {
+    "dutch_word": "slecht",
+    "english_translations": [
+      "bad"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Dit is slecht.",
+    "english_sentence": "This is bad.",
+    "number": 89
+  },
+  {
+    "dutch_word": "gebruiken",
+    "english_translations": [
+      "to use", "use"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het gebruiken is belangrijk.",
+    "english_sentence": "Using is important.",
+    "number": 90
+  },
+  {
+    "dutch_word": "spelen",
+    "english_translations": [
+      "playing"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het spelen is leuk.",
+    "english_sentence": "Playing is fun.",
+    "number": 91
+  },
+  {
+    "dutch_word": "leven",
+    "english_translations": [
+      "life"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het leven is belangrijk.",
+    "english_sentence": "Life is important.",
+    "number": 92
+  },
+  {
+    "dutch_word": "heet",
+    "english_translations": [
+      "hot"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Het is heet vandaag.",
+    "english_sentence": "It is hot today.",
+    "number": 93
+  },
+  {
+    "dutch_word": "regenachtig",
+    "english_translations": [
+      "rainy"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Het is regenachtig vandaag.",
+    "english_sentence": "It is rainy today.",
+    "number": 94
+  },
+  {
+    "dutch_word": "rood",
+    "english_translations": [
+      "red"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Ik zie iets roods.",
+    "english_sentence": "I see something red.",
+    "number": 95
+  },
+  {
+    "dutch_word": "spiegel",
+    "english_translations": [
+      "mirror"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De spiegel is belangrijk.",
+    "english_sentence": "The mirror is important.",
+    "number": 96
+  },
+  {
+    "dutch_word": "buik",
+    "english_translations": [
+      "stomach"
+    ],
+    "particle": "de",
+    "dutch_sentence": "Dit is een buik.",
+    "english_sentence": "This is a stomach.",
+    "number": 97
+  },
+  {
+    "dutch_word": "badkamer",
+    "english_translations": [
+      "bathroom"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De badkamer is mooi.",
+    "english_sentence": "The bathroom is beautiful.",
+    "number": 98
+  },
+  {
+    "dutch_word": "wit",
+    "english_translations": [
+      "white"
+    ],
+    "particle": "het",
+    "dutch_sentence": "Het shirt is wit.",
+    "english_sentence": "The shirt is white.",
+    "number": 99
+  },
+  {
+    "dutch_word": "weg",
+    "english_translations": [
+      "road", "away"
+    ],
+    "particle": "de",
+    "dutch_sentence": "De weg is mooi.",
+    "english_sentence": "The road is beautiful.",
+    "number": 100
+  }
+]
